@@ -1,4 +1,4 @@
-# Churn Prediction
+# Churn Prediction using Iranian Telecom Dataset
 
 The objective of this project is to predict customer who are likely to churn using Machine Learning.
 
@@ -20,4 +20,3 @@ iranian_churn = fetch_ucirepo(id=563)
 # data (as pandas dataframes) 
 X = iranian_churn.data.features 
 y = iranian_churn.data.targets 
-```
