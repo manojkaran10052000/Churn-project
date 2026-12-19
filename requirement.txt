@@ -1,0 +1,6 @@
+numpy
+skikit-learn
+pandas
+matplotlip
+seaborn
+joblib
