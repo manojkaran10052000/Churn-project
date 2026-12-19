@@ -1,6 +1,6 @@
-numpy == 2.21.0S
+numpy == 2.21.0
 skikit-learn
 pandas
 matplotlip
 seaborn
-joblib
+joblibgit 
