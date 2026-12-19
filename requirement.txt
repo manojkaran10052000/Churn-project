@@ -1,5 +1,5 @@
 numpy == 2.21.0S
-skikit-learn
+skikit-learn = 3.13.0
 pandas
 matplotlip
 seaborn
