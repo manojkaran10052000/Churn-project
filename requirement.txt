@@ -3,4 +3,4 @@ skikit-learn
 pandas
 matplotlip
 seaborn
-joblibgitS
+joblib
